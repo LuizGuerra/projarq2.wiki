@@ -1,3 +1,3 @@
 ### Diagrama de classe
 
-![](C:/Users/Alberto Pinalli/Desktop/Projarq/![](C:/Users/Alberto Pinalli/Desktop/Projarq/diagram2.png)diagram2.png)
+![diagram1](https://user-images.githubusercontent.com/18580532/100887737-12ca8b00-3494-11eb-8fce-195da85a124d.png)
