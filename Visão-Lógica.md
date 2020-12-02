@@ -7,3 +7,5 @@
 
 ### Diagrama de pacotes
 ![pacotes](https://user-images.githubusercontent.com/18580532/100932064-17119b00-34ca-11eb-87a0-d50141c02dcb.png)
+
+### Diagrama de sequência
