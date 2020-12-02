@@ -51,7 +51,7 @@ final public class ShoppingCartSingleton {
         System.out.println("Added a total of " + counter + " items.");
     }
 
-# Facade pattern
+# Facade Pattern
 #### O Padrão Facade é do tipo estrutural . É usado quando um sistema é muito complexo ou difícil de entender, já que possui um grande número de classes independentes ou se trechos de código fonte estão indisponíveis. Este padrão esconde as complexidades de um sistema maior e provê uma interface simplificada ao cliente. Tipicamente envolve uma única classe responsável por englobar uma série de membros requeridos pelo cliente. Estes membros acessam o sistema em nome do Facade e escondem os detalhes de implementação.
 
 #### As classes  EcommercesFacade, Facade, NetworkFacade e ViewFacade implementam o padrão
@@ -152,11 +152,7 @@ public class Facade {
     }
 
     public void updateEcommerceInformation() {
-//        print("Select a ecommerce to update:");
-//        AtomicInteger aux = new AtomicInteger(1);
-//        view.printArray(connections.stream().map(a -> "" + (aux.getAndIncrement()) + ". " + a.ecommerce).toArray());
-//        System.out.println(aux + ". Exit");
-//        int flag = InputManager.decisionBranch();
+
         print("Updating ecommerce information...");
         updateEcommerces();
         print("Update completed.");
@@ -235,4 +231,49 @@ public class ViewFacade {
         view.printMessage(message);
     }
 }
+
+# Obeserve Pattern
+#### O Observer é um padrão de projeto de software que define uma dependência um-para-muitos entre objetos de modo que quando um objeto muda o estado, todos seus dependentes são notificados e atualizados automaticamente. Permite que objetos interessados sejam avisados da mudança de estado ou outros eventos ocorrendo num outro objeto.
+#### A classe ViewController implementa a interface ShoppingCartObserver 
+
+public class ViewController implements ShoppingCartObserver {
+    private final Facade facade;
+
+    public ViewController() {
+        facade = new Facade();
+        facade.updateEcommerces();
+        ShoppingCartSingleton.synchronised().addObserver(this);
+    }
+
+    public void start() {
+        int flag = -1;
+        while (flag != 10) {
+            facade.loadOptions();
+            flag = InputManager.decisionBranch();
+            if (flag == 0) { continue; }
+            switch (flag) {
+                case 1: facade.connectToEcommerce(InputManager.connectToEcommerce()); break;
+                case 2: facade.removeEcommerce(); break;
+                case 3: facade.showAllEcommerces(); break;
+                case 4: facade.updateEcommerceInformation(); break;
+                case 5: facade.checkOrdersByEcommerce(); break;
+                case 6: facade.showAllOrders(); break;
+                case 10: facade.print("Exiting..."); break;
+                default: facade.print("Default reached.");
+            }
+        }
+        facade.print("Process exited.");
+    }
+
+    @Override
+    public void update() {
+        facade.print("ShoppingCart updated!");
+    }
+}
+
+public interface ShoppingCartObserver {
+    public void update();
+}
+
+
 
