@@ -4,3 +4,6 @@
 
 ### Diagrama de classe
 ![2](https://user-images.githubusercontent.com/18580532/100931664-981c6280-34c9-11eb-9459-8b8983d60fa9.png)
+
+### Diagrama de pacotes
+![pacotes](https://user-images.githubusercontent.com/18580532/100932064-17119b00-34ca-11eb-87a0-d50141c02dcb.png)
