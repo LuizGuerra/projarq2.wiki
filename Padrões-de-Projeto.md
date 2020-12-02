@@ -1,6 +1,6 @@
 ## Singleton Pattern
-Singleton é um (anti-)padrão de projeto de software (do inglês Design Pattern). Este padrão garante a existência de apenas uma instância de uma classe, mantendo um ponto global de acesso ao seu objeto.<p>
- A class ShoppingCartSingleton garante que só seja criada uma instância do carrinho
+#### Singleton é um (anti-)padrão de projeto de software (do inglês Design Pattern). Este padrão garante a existência de apenas uma instância de uma classe, mantendo um ponto global de acesso ao seu objeto.<p>
+#### A class ShoppingCartSingleton garante que só seja criada uma instância do carrinho
 
 final public class ShoppingCartSingleton {
 
