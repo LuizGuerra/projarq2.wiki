@@ -1,3 +1,6 @@
 ### Diagrama de classe
-
 ![diagram1](https://user-images.githubusercontent.com/18580532/100887737-12ca8b00-3494-11eb-8fce-195da85a124d.png)
+
+
+### Diagrama de classe
+![2](https://user-images.githubusercontent.com/18580532/100931664-981c6280-34c9-11eb-9459-8b8983d60fa9.png)
