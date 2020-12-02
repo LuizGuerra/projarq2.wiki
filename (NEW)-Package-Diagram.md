@@ -1,1 +1,0 @@
-![](https://github.com/LuizGuerra/projarq2/blob/main/diagrams/packagediagram.png)
