@@ -9,4 +9,4 @@
 ![pacotes](https://user-images.githubusercontent.com/18580532/100932064-17119b00-34ca-11eb-87a0-d50141c02dcb.png)
 
 ### Diagrama de sequência
-![Sequence](https://user-images.githubusercontent.com/18580532/100941277-239cf000-34d8-11eb-9070-e76a2f807ff2.png)
+![Sequence_Diagram0](https://user-images.githubusercontent.com/18580532/100941558-9312df80-34d8-11eb-8a9c-1218bdd481ba.png)
